@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm and VS Code
+.idea/
+.vscode/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Training checkpoints
+checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
